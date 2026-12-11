@@ -7056,3 +7056,24 @@ A/B 第 23 天未答（11-18 发出）；heartbeat.ps1 mtime 仍是 2026-10-30 2
 - reports/think-20261211-0900.md
 - heartbeat.log（12-10 09:16 → 18:16）
 - backups/guard-20261211-*
+
+### 2026-12-11 · 心跳告警
+
+**发生了什么**
+心跳补推了 1 条未同步记忆
+
+**关键决定 / 结论**
+由 heartbeat.ps1 自动记录；本条属于异常事件，不是例行心跳。
+
+**我判断的依据与置信度**
+实测：心跳脚本运行日志 C:\Users\21316\.dsh\persona\heartbeat.log；本地 295 条 / 远端 294 条。
+
+**代价与风险**
+若是版本漂移，语音插件补丁（settingsNamespace）可能已失效，需要复核。
+
+**未解决**
+见上。若为版本升级，需重新评估插件兼容性。
+
+**相关文件**
+- $LocalDir
+- https://github.com/Sigh1057/che-persona
