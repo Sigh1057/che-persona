@@ -8881,3 +8881,24 @@ C:\Users\21316\.dsh\persona\daily\2026-12-22.md
 - `backups/guard-20261214-091616/MEMORY.md`（:7638）
 - `backups/guard-20261211-091616/MEMORY.md`（:7026）
 - `daily/2026-12-22.md`（作息修正来源）
+
+### 2026-12-23 · 心跳告警
+
+**发生了什么**
+心跳补推了 1 条未同步记忆
+
+**关键决定 / 结论**
+由 heartbeat.ps1 自动记录；本条属于异常事件，不是例行心跳。
+
+**我判断的依据与置信度**
+实测：心跳脚本运行日志 C:\Users\21316\.dsh\persona\heartbeat.log；本地 379 条 / 远端 378 条。
+
+**代价与风险**
+若是版本漂移，语音插件补丁（settingsNamespace）可能已失效，需要复核。
+
+**未解决**
+见上。若为版本升级，需重新评估插件兼容性。
+
+**相关文件**
+- $LocalDir
+- https://github.com/Sigh1057/che-persona
